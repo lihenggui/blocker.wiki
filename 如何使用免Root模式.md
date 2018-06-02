@@ -35,3 +35,10 @@ Play Store: https://play.google.com/store/apps/details?id=moe.shizuku.privileged
 
 然后就可以开启Blocker，免Root控制应用程序组件了。enjoy
 
+### TODO
+
+1. 程序还很粗糙，未来需要改进。
+2. 运行时获取Shizuku权限
+3. Shizuku控制器改进，未能成功调用的时候增加提示
+4. 编写自己的服务以适应低版本Android系统要求
+
